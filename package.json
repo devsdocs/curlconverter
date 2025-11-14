@@ -19,7 +19,7 @@
     "converter"
   ],
   "dependencies": {
-    "cookie": "^0.4.0",
+    "cookie": "^0.7.0",
     "jsesc": "^2.5.2",
     "nunjucks": "^3.2.2",
     "query-string": "^6.13.1",
@@ -28,7 +28,7 @@
     "yargs": "git@github.com:NickCarneiro/yargs-ansi.git"
   },
   "devDependencies": {
-    "standard": "^14.3.1",
+    "standard": "^17.1.2",
     "tape": "^4.11.0"
   },
   "scripts": {
